@@ -28,6 +28,25 @@
 * Planned(plans) to send Baldur’s Gate down as well.
 
 
+# Organizations:
+
+## Flaming Fist
+* Mercenary group turned Baldur’s Gate police force.
+* Arresting Hellriders on sight
+
+## Hellriders
+* AKA: Knights of Elturgard
+* May blame Baldur’s Gate for Elturel’s destruction
+* Being arrested on sight by Flaming Fist
+* Formed from the survivors of the High Riders after Zariel led them in battle against Avernus.
+
+## Cult of the Dead Three:
+* Worship Bane, Bhaal, and Myrkul
+* Was mostly quiet, until Ravengard’s disappearance.
+
+## Tiamat worshippers:
+* Purports to be working against Zariel
+
 
 # People of (past) interest:
 <details>
@@ -123,23 +142,3 @@
 * Captain of the Flaming Fist
 
 </details>
-
-
-# Organizations:
-
-## Flaming Fist
-* Mercenary group turned Baldur’s Gate police force.
-* Arresting Hellriders on sight
-
-## Hellriders
-* AKA: Knights of Elturgard
-* May blame Baldur’s Gate for Elturel’s destruction
-* Being arrested on sight by Flaming Fist
-* Formed from the survivors of the High Riders after Zariel led them in battle against Avernus.
-
-## Cult of the Dead Three:
-* Worship Bane, Bhaal, and Myrkul
-* Was mostly quiet, until Ravengard’s disappearance.
-
-## Tiamat worshippers:
-* Purports to be working against Zariel
